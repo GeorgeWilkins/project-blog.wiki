@@ -1,3 +1,1 @@
-This Wiki contains documentation of my various personal projects. It acts as the backend for my [project blog website](https://georgewilkins.github.io/project-blog/), which provides an alternate way of browsing them.
-
-For more details, see the repository [README](https://github.com/GeorgeWilkins/project-blog), which explains how the Wiki is fetched and parsed to be displayed by the website.
+This is a collection of personal hardware projects I've completed. They cover a wide range of subjects and hobbies; from laser cutting and 3D printing to headphones, mechanical keyboards, cars and airsoft.
