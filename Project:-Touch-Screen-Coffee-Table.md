@@ -74,3 +74,9 @@ The end result is fantastic and I'm pleased things went more or less as planned.
 I've since under-slung a Q Acoustics Q-TV2 speaker box (designed to mount behind TVs) to provide impactful sound directly from the table instead than relying on an external wireless speaker system.
 
 One of the unexpected uses for this table is general web-browsing and content consumption (particularly while YouTube plays on the main HTPC/TV). This works particularly well when collaboratively looking for things with friends and family; e.g. shopping, researching topics, etc
+
+
+### More Photos
+![DSC_0361](https://github.com/GeorgeWilkins/project-blog/assets/26125029/d8098495-a6cf-4087-b011-17f16e061917)
+![DSC_0433](https://github.com/GeorgeWilkins/project-blog/assets/26125029/f4cedf9b-9de5-41f8-8783-8725d411d0c2)
+![DSC_0490](https://github.com/GeorgeWilkins/project-blog/assets/26125029/b4e4bf20-60e4-45d3-8035-ec7592ec5c3b)
